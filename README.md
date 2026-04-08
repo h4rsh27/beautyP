@@ -1,1 +1,2 @@
 # beautyP
+# student-management-system
